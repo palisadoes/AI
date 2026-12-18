@@ -1,0 +1,8 @@
+matplotlib
+keras
+tensorflow
+pandas
+numpy
+sklearn
+hyperopt
+lightgbm
